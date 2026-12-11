@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+.venv.nosync/
+data/
+*.parquet
+espn_cache/
+.DS_Store
